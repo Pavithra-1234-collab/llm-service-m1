@@ -2,7 +2,7 @@
 import { useState } from "react";
 import "./App.css";
 
-const API_URL = "https://llm-service-m1-1.onrender.com";
+const API_URL = "https://llm-service-m1-2.onrender.com";
 
 function App() {
   const [message, setMessage] = useState("");

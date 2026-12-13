@@ -19,3 +19,4 @@ documents/parsed/*
 documents/parsed/embeddings/*
 !documents/parsed/embeddings/embeddings.npy
 !documents/parsed/embeddings/metadata.json
+!documents/parsed/chunks.json

@@ -1,7 +1,7 @@
 
 from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
-from routers import chat, extract
+from routers import chat, extract, answer
 
 app = FastAPI(
     title="LLM Service",
@@ -20,6 +20,8 @@ app.add_middleware(
 
 app.include_router(chat.router)
 app.include_router(extract.router)
+app.include_router(answer.router)
+
 
 @app.get("/")
 def home():

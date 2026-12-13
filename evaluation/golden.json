@@ -1,0 +1,217 @@
+
+[
+  {
+    "id": 1,
+    "type": "text",
+    "question": "What was the estimated marine fish landing along mainland India in 2023?",
+    "expected_answer": "3.53 million tonnes",
+    "source_page": 6
+  },
+  {
+    "id": 2,
+    "type": "text",
+    "question": "By what percentage did mainland India's marine fish landings increase in 2023 compared with 2022?",
+    "expected_answer": "1.2%",
+    "source_page": 6
+  },
+  {
+    "id": 3,
+    "type": "text",
+    "question": "By what percentage did mainland India's marine fish landings increase in 2023 compared with 2021?",
+    "expected_answer": "15.75%",
+    "source_page": 6
+  },
+  {
+    "id": 4,
+    "type": "text",
+    "question": "What was the total estimated marine fish landing of India including localized resources and Andaman and Nicobar Islands in 2023?",
+    "expected_answer": "3.74 million tonnes",
+    "source_page": 6
+  },
+  {
+    "id": 5,
+    "type": "text",
+    "question": "How many tonnes of marine fish landings were estimated from Andaman and Nicobar Islands?",
+    "expected_answer": "18,381 tonnes",
+    "source_page": 6
+  },
+  {
+    "id": 6,
+    "type": "text",
+    "question": "How many marine finfish and shellfish stocks were assessed in the Marine Fish Stock Status of India 2022 report?",
+    "expected_answer": "135 stocks",
+    "source_page": 6
+  },
+  {
+    "id": 7,
+    "type": "text",
+    "question": "What percentage of assessed marine fish stocks were found to be healthy?",
+    "expected_answer": "91.1%",
+    "source_page": 6
+  },
+  {
+    "id": 8,
+    "type": "text",
+    "question": "What percentage of assessed marine fish stocks were at sustainable levels?",
+    "expected_answer": "86.7%",
+    "source_page": 6
+  },
+  {
+    "id": 9,
+    "type": "text",
+    "question": "What was the estimated carbon footprint per kilogram of fish from India's mechanized fishery sector?",
+    "expected_answer": "1.47 kg CO2 equivalent per kg of fish",
+    "source_page": 6
+  },
+  {
+    "id": 10,
+    "type": "text",
+    "question": "Which state occupied the first position in marine fish landings in 2023?",
+    "expected_answer": "Gujarat",
+    "source_page": 11
+  },
+  {
+    "id": 11,
+    "type": "text",
+    "question": "Which marine fish resource retained its first position in 2023 compared with 2022?",
+    "expected_answer": "Indian mackerel",
+    "source_page": 24
+  },
+  {
+    "id": 12,
+    "type": "text",
+    "question": "Which quarter recorded the maximum marine fish landings in 2023?",
+    "expected_answer": "Fourth quarter (October-December), with 1.29 million tonnes",
+    "source_page": 24
+  },
+  {
+    "id": 13,
+    "type": "table",
+    "question": "According to the 2023 marine fish landings table, what was the total mainland marine fish landing in tonnes?",
+    "expected_answer": "3,530,491 tonnes",
+    "source_page": 22
+  },
+  {
+    "id": 14,
+    "type": "table",
+    "question": "According to the 2023 marine fish landings table, which state recorded the highest marine fish landings?",
+    "expected_answer": "Gujarat",
+    "source_page": 22
+  },
+  {
+    "id": 15,
+    "type": "table",
+    "question": "How many tonnes of Indian mackerel were recorded in the 2023 marine fish landings table?",
+    "expected_answer": "343,042 tonnes",
+    "source_page": 22
+  },
+  {
+    "id": 16,
+    "type": "table",
+    "question": "How many tonnes of oil sardine were recorded in the 2023 marine fish landings table?",
+    "expected_answer": "245,420 tonnes",
+    "source_page": 22
+  },
+  {
+    "id": 17,
+    "type": "table",
+    "question": "How many tonnes of ribbon fishes were recorded in the 2023 marine fish landings table?",
+    "expected_answer": "269,616 tonnes",
+    "source_page": 22
+  },
+  {
+    "id": 18,
+    "type": "table",
+    "question": "What was the estimated landing of silver pomfret in 2023?",
+    "expected_answer": "21,585 tonnes",
+    "source_page": 22
+  },
+
+  {
+  "id": 19,
+  "type": "scan",
+  "question": "According to the Major Events page, where and when was the XVI Agricultural Science Congress 2023 held?",
+  "expected_answer": "Kochi, Kerala, from 10–13 October 2023.",
+  "source_page": 223
+},
+{
+  "id": 20,
+  "type": "scan",
+  "question": "Which organisation's name is visible on the banner in the Official Language page?",
+  "expected_answer": "Kochi Town Official Language Implementation Committee.",
+  "source_page": 235
+},
+
+{
+  "id": 22,
+  "type": "scan",
+  "question": "According to the regional distribution chart on page 23, which region contributed the highest share of marine fish landings, and what was its percentage?",
+  "expected_answer": "Southwest (SW) region, 37%.",
+  "source_page": 23
+},
+{
+  "id": 23,
+  "type": "scan",
+  "question": "According to the Assemblage (%) chart on page 24, which category contributed the largest share of marine fish landings, and what was its percentage?",
+  "expected_answer": "Pelagic finfish, 55%.",
+  "source_page": 24
+},
+{
+  "id": 24,
+  "type": "scan",
+  "question": "According to the major landings chart on page 46, what were the non-penaeid shrimp landings in Gujarat in 2023?",
+  "expected_answer": "169.61 thousand tonnes",
+  "source_page": 46
+},
+{
+  "id": 25,
+  "type": "scan",
+  "question": "According to the valuation data on page 158, what was the marketing efficiency of marine fisheries in 2023?",
+  "expected_answer": "72.42%",
+  "source_page": 158
+},
+
+  {
+    "id": 25,
+    "type": "unanswerable",
+    "question": "Who is the current President of France?",
+    "expected_answer": "I don't know. The document does not contain information about the President of France.",
+    "source_page": null
+  },
+  {
+    "id": 26,
+    "type": "unanswerable",
+    "question": "What was India's population in 2023?",
+    "expected_answer": "I don't know. The document does not provide India's population in 2023.",
+    "source_page": null
+  },
+  {
+    "id": 27,
+    "type": "unanswerable",
+    "question": "What was the GDP growth rate of India in 2023?",
+    "expected_answer": "I don't know. The document does not provide India's GDP growth rate.",
+    "source_page": null
+  },
+  {
+    "id": 28,
+    "type": "unanswerable",
+    "question": "What was the average rainfall in Chennai during 2023?",
+    "expected_answer": "I don't know. The document does not contain Chennai's rainfall data.",
+    "source_page": null
+  },
+  {
+    "id": 29,
+    "type": "unanswerable",
+    "question": "Which country exported the most automobiles in 2023?",
+    "expected_answer": "I don't know. The document does not provide automobile export rankings.",
+    "source_page": null
+  },
+  {
+    "id": 30,
+    "type": "unanswerable",
+    "question": "What is the current price of crude oil per barrel?",
+    "expected_answer": "I don't know. The document does not provide current crude oil prices.",
+    "source_page": null
+  }
+
+]

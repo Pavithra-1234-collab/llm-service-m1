@@ -1,0 +1,710 @@
+[
+    {
+        "id": 1,
+        "type": "text",
+        "question": "What was the estimated marine fish landing along mainland India in 2023?",
+        "expected_answer": "3.53 million tonnes",
+        "actual_answer": "",
+        "passed": false,
+        "latency_seconds": 0.36,
+        "citations": [],
+        "error": "HTTP 500: {'detail': \"429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\\\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 15, model: gemini-3.5-flash-lite, description: Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\\\\nPlease retry in 21.050895078s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerMinutePerProjectPerModel-FreeTier', 'quotaDimensions': {'model': 'gemini-3.5-flash-lite', 'location': 'global'}, 'quotaValue': '15'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '21s'}]}}\"}"
+    },
+    {
+        "id": 2,
+        "type": "text",
+        "question": "By what percentage did mainland India's marine fish landings increase in 2023 compared with 2022?",
+        "expected_answer": "1.2%",
+        "actual_answer": "",
+        "passed": false,
+        "latency_seconds": 0.79,
+        "citations": [],
+        "error": "HTTP 500: {'detail': \"429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\\\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 15, model: gemini-3.5-flash-lite, description: Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\\\\nPlease retry in 5.584917691s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerMinutePerProjectPerModel-FreeTier', 'quotaDimensions': {'model': 'gemini-3.5-flash-lite', 'location': 'global'}, 'quotaValue': '15'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '5s'}]}}\"}"
+    },
+    {
+        "id": 3,
+        "type": "text",
+        "question": "By what percentage did mainland India's marine fish landings increase in 2023 compared with 2021?",
+        "expected_answer": "15.75%",
+        "actual_answer": "Based on the provided documents, mainland India's marine fish landings increased by **15.75%** in 2023 compared to the year 2021 [Page 6, Page 22].",
+        "passed": true,
+        "latency_seconds": 4.26,
+        "citations": [
+            {
+                "page": 22,
+                "chunk_id": 80
+            },
+            {
+                "page": 9,
+                "chunk_id": 19
+            },
+            {
+                "page": 6,
+                "chunk_id": 11
+            },
+            {
+                "page": 22,
+                "chunk_id": 79
+            },
+            {
+                "page": 9,
+                "chunk_id": 20
+            }
+        ],
+        "error": null
+    },
+    {
+        "id": 4,
+        "type": "text",
+        "question": "What was the total estimated marine fish landing of India including localized resources and Andaman and Nicobar Islands in 2023?",
+        "expected_answer": "3.74 million tonnes",
+        "actual_answer": "Based on the provided documents, the total estimated marine fish landings of India in 2023, including the Andaman and Nicobar Islands and resources harvested by localized efforts, was 3.74 million tonnes (specifically 3,744,304 tonnes) [Page 6, Page 9, Page 22].",
+        "passed": true,
+        "latency_seconds": 5.76,
+        "citations": [
+            {
+                "page": 9,
+                "chunk_id": 19
+            },
+            {
+                "page": 11,
+                "chunk_id": 28
+            },
+            {
+                "page": 6,
+                "chunk_id": 11
+            },
+            {
+                "page": 22,
+                "chunk_id": 85
+            },
+            {
+                "page": 22,
+                "chunk_id": 82
+            }
+        ],
+        "error": null
+    },
+    {
+        "id": 5,
+        "type": "text",
+        "question": "How many tonnes of marine fish landings were estimated from Andaman and Nicobar Islands?",
+        "expected_answer": "18,381 tonnes",
+        "actual_answer": "",
+        "passed": false,
+        "latency_seconds": 0.06,
+        "citations": [],
+        "error": "HTTP 500: {'detail': '[Errno 11001] getaddrinfo failed'}"
+    },
+    {
+        "id": 6,
+        "type": "text",
+        "question": "How many marine finfish and shellfish stocks were assessed in the Marine Fish Stock Status of India 2022 report?",
+        "expected_answer": "135 stocks",
+        "actual_answer": "A total of 135 marine finfish and shellfish stocks were assessed in the Marine Fish Stock Status of India 2022 report [Page 6, Page 9].",
+        "passed": true,
+        "latency_seconds": 4.45,
+        "citations": [
+            {
+                "page": 9,
+                "chunk_id": 20
+            },
+            {
+                "page": 6,
+                "chunk_id": 12
+            },
+            {
+                "page": 6,
+                "chunk_id": 11
+            },
+            {
+                "page": 11,
+                "chunk_id": 29
+            },
+            {
+                "page": 11,
+                "chunk_id": 30
+            }
+        ],
+        "error": null
+    },
+    {
+        "id": 7,
+        "type": "text",
+        "question": "What percentage of assessed marine fish stocks were found to be healthy?",
+        "expected_answer": "91.1%",
+        "actual_answer": "Based on the provided documents, **91.1%** of the assessed marine fish stocks were found to be healthy [Page 6, Page 9, Page 11, Page 190].",
+        "passed": true,
+        "latency_seconds": 6.08,
+        "citations": [
+            {
+                "page": 9,
+                "chunk_id": 20
+            },
+            {
+                "page": 190,
+                "chunk_id": 528
+            },
+            {
+                "page": 6,
+                "chunk_id": 12
+            },
+            {
+                "page": 11,
+                "chunk_id": 30
+            },
+            {
+                "page": 11,
+                "chunk_id": 29
+            }
+        ],
+        "error": null
+    },
+    {
+        "id": 8,
+        "type": "text",
+        "question": "What percentage of assessed marine fish stocks were at sustainable levels?",
+        "expected_answer": "86.7%",
+        "actual_answer": "Based on the provided documents, **86.7%** of the assessed marine fish stocks were at sustainable levels [Page 6, Page 9, Page 11].",
+        "passed": true,
+        "latency_seconds": 5.17,
+        "citations": [
+            {
+                "page": 6,
+                "chunk_id": 12
+            },
+            {
+                "page": 9,
+                "chunk_id": 20
+            },
+            {
+                "page": 11,
+                "chunk_id": 30
+            },
+            {
+                "page": 73,
+                "chunk_id": 215
+            },
+            {
+                "page": 190,
+                "chunk_id": 528
+            }
+        ],
+        "error": null
+    },
+    {
+        "id": 9,
+        "type": "text",
+        "question": "What was the estimated carbon footprint per kilogram of fish from India's mechanized fishery sector?",
+        "expected_answer": "1.47 kg CO2 equivalent per kg of fish",
+        "actual_answer": "The estimated carbon footprint from India's mechanized fishery sector was 1.47 kg of CO2 equivalent emissions ($\\text{CO}_2\\text{e}$) per kg of fish [Page 6].",
+        "passed": true,
+        "latency_seconds": 5.7,
+        "citations": [
+            {
+                "page": 6,
+                "chunk_id": 12
+            },
+            {
+                "page": 9,
+                "chunk_id": 21
+            },
+            {
+                "page": 155,
+                "chunk_id": 414
+            },
+            {
+                "page": 13,
+                "chunk_id": 40
+            },
+            {
+                "page": 13,
+                "chunk_id": 41
+            }
+        ],
+        "error": null
+    },
+    {
+        "id": 10,
+        "type": "text",
+        "question": "Which state occupied the first position in marine fish landings in 2023?",
+        "expected_answer": "Gujarat",
+        "actual_answer": "Gujarat occupied the first position in marine fish landings in 2023 [Page 11, Page 22, Page 46].",
+        "passed": true,
+        "latency_seconds": 4.97,
+        "citations": [
+            {
+                "page": 22,
+                "chunk_id": 80
+            },
+            {
+                "page": 11,
+                "chunk_id": 28
+            },
+            {
+                "page": 46,
+                "chunk_id": 142
+            },
+            {
+                "page": 23,
+                "chunk_id": 86
+            },
+            {
+                "page": 88,
+                "chunk_id": 252
+            }
+        ],
+        "error": null
+    },
+    {
+        "id": 11,
+        "type": "text",
+        "question": "Which marine fish resource retained its first position in 2023 compared with 2022?",
+        "expected_answer": "Indian mackerel",
+        "actual_answer": "Based on the provided documents, the **Indian mackerel** retained its first position in 2023 compared to the landings in 2022 [Page 24].",
+        "passed": true,
+        "latency_seconds": 4.33,
+        "citations": [
+            {
+                "page": 24,
+                "chunk_id": 89
+            },
+            {
+                "page": 23,
+                "chunk_id": 87
+            },
+            {
+                "page": 88,
+                "chunk_id": 252
+            },
+            {
+                "page": 84,
+                "chunk_id": 241
+            },
+            {
+                "page": 46,
+                "chunk_id": 142
+            }
+        ],
+        "error": null
+    },
+    {
+        "id": 12,
+        "type": "text",
+        "question": "Which quarter recorded the maximum marine fish landings in 2023?",
+        "expected_answer": "Fourth quarter (October-December), with 1.29 million tonnes",
+        "actual_answer": "Based on the provided document, the maximum marine fish landings in 2023 occurred in the fourth quarter (October-December) [Page 24].",
+        "passed": false,
+        "latency_seconds": 3.79,
+        "citations": [
+            {
+                "page": 24,
+                "chunk_id": 90
+            },
+            {
+                "page": 24,
+                "chunk_id": 91
+            },
+            {
+                "page": 88,
+                "chunk_id": 253
+            },
+            {
+                "page": 48,
+                "chunk_id": 148
+            },
+            {
+                "page": 51,
+                "chunk_id": 156
+            }
+        ],
+        "error": null
+    },
+    {
+        "id": 13,
+        "type": "table",
+        "question": "According to the 2023 marine fish landings table, what was the total mainland marine fish landing in tonnes?",
+        "expected_answer": "3,530,491 tonnes",
+        "actual_answer": "According to the provided documents, the estimated marine fish landings along the mainland of India in 2023 was 3.53 million tonnes [Page 9, Page 22].",
+        "passed": false,
+        "latency_seconds": 7.56,
+        "citations": [
+            {
+                "page": 9,
+                "chunk_id": 19
+            },
+            {
+                "page": 22,
+                "chunk_id": 80
+            },
+            {
+                "page": 22,
+                "chunk_id": 79
+            },
+            {
+                "page": 6,
+                "chunk_id": 11
+            },
+            {
+                "page": 11,
+                "chunk_id": 28
+            }
+        ],
+        "error": null
+    },
+    {
+        "id": 14,
+        "type": "table",
+        "question": "According to the 2023 marine fish landings table, which state recorded the highest marine fish landings?",
+        "expected_answer": "Gujarat",
+        "actual_answer": "According to the provided documents, Gujarat recorded the highest marine fish landings in 2023 with 8.23 lakh tonnes [Page 22].",
+        "passed": true,
+        "latency_seconds": 5.3,
+        "citations": [
+            {
+                "page": 22,
+                "chunk_id": 80
+            },
+            {
+                "page": 46,
+                "chunk_id": 142
+            },
+            {
+                "page": 23,
+                "chunk_id": 86
+            },
+            {
+                "page": 158,
+                "chunk_id": 421
+            },
+            {
+                "page": 88,
+                "chunk_id": 252
+            }
+        ],
+        "error": null
+    },
+    {
+        "id": 15,
+        "type": "table",
+        "question": "How many tonnes of Indian mackerel were recorded in the 2023 marine fish landings table?",
+        "expected_answer": "343,042 tonnes",
+        "actual_answer": "Based on the provided document, 343,042 tonnes of Indian mackerel were recorded in the 2023 marine fish landings table [Page 22].",
+        "passed": true,
+        "latency_seconds": 13.98,
+        "citations": [
+            {
+                "page": 22,
+                "chunk_id": 82
+            },
+            {
+                "page": 23,
+                "chunk_id": 87
+            },
+            {
+                "page": 23,
+                "chunk_id": 88
+            },
+            {
+                "page": 24,
+                "chunk_id": 89
+            },
+            {
+                "page": 54,
+                "chunk_id": 162
+            }
+        ],
+        "error": null
+    },
+    {
+        "id": 16,
+        "type": "table",
+        "question": "How many tonnes of oil sardine were recorded in the 2023 marine fish landings table?",
+        "expected_answer": "245,420 tonnes",
+        "actual_answer": "Based on the provided document, 245,420 tonnes of oil sardine were recorded in the 2023 marine fish landings [Page 22].",
+        "passed": true,
+        "latency_seconds": 8.42,
+        "citations": [
+            {
+                "page": 22,
+                "chunk_id": 82
+            },
+            {
+                "page": 23,
+                "chunk_id": 87
+            },
+            {
+                "page": 23,
+                "chunk_id": 88
+            },
+            {
+                "page": 57,
+                "chunk_id": 169
+            },
+            {
+                "page": 54,
+                "chunk_id": 162
+            }
+        ],
+        "error": null
+    },
+    {
+        "id": 17,
+        "type": "table",
+        "question": "How many tonnes of ribbon fishes were recorded in the 2023 marine fish landings table?",
+        "expected_answer": "269,616 tonnes",
+        "actual_answer": "Based on the provided document, 269,616 tonnes of ribbon fishes were recorded in the 2023 marine fish landings table [Page 22].",
+        "passed": true,
+        "latency_seconds": 5.24,
+        "citations": [
+            {
+                "page": 22,
+                "chunk_id": 82
+            },
+            {
+                "page": 23,
+                "chunk_id": 87
+            },
+            {
+                "page": 23,
+                "chunk_id": 88
+            },
+            {
+                "page": 46,
+                "chunk_id": 143
+            },
+            {
+                "page": 46,
+                "chunk_id": 144
+            }
+        ],
+        "error": null
+    },
+    {
+        "id": 18,
+        "type": "table",
+        "question": "What was the estimated landing of silver pomfret in 2023?",
+        "expected_answer": "21,585 tonnes",
+        "actual_answer": "I don't know. The document does not contain enough relevant information.",
+        "passed": false,
+        "latency_seconds": 4.5,
+        "citations": [],
+        "error": null
+    },
+    {
+        "id": 19,
+        "type": "scan",
+        "question": "According to the Major Events page, where and when was the XVI Agricultural Science Congress 2023 held?",
+        "expected_answer": "Kochi, Kerala, from 10–13 October 2023.",
+        "actual_answer": "According to the provided documents, the XVI Agricultural Science Congress 2023 was held from October 10th to 13th, 2023, at Hotel Le Méridien in Kochi [Page 15, Page 224].",
+        "passed": false,
+        "latency_seconds": 5.45,
+        "citations": [
+            {
+                "page": 224,
+                "chunk_id": 672
+            },
+            {
+                "page": 15,
+                "chunk_id": 49
+            },
+            {
+                "page": 189,
+                "chunk_id": 525
+            },
+            {
+                "page": 19,
+                "chunk_id": 74
+            },
+            {
+                "page": 271,
+                "chunk_id": 982
+            }
+        ],
+        "error": null
+    },
+    {
+        "id": 20,
+        "type": "scan",
+        "question": "Which organisation's name is visible on the banner in the Official Language page?",
+        "expected_answer": "Kochi Town Official Language Implementation Committee.",
+        "actual_answer": "I don't know. The document does not contain enough relevant information.",
+        "passed": false,
+        "latency_seconds": 3.74,
+        "citations": [],
+        "error": null
+    },
+    {
+        "id": 22,
+        "type": "scan",
+        "question": "According to the regional distribution chart on page 23, which region contributed the highest share of marine fish landings, and what was its percentage?",
+        "expected_answer": "Southwest (SW) region, 37%.",
+        "actual_answer": "According to the regional distribution chart on page 23, the southwest (SW) region contributed the highest share of marine fish landings at 37% [Page 23].",
+        "passed": true,
+        "latency_seconds": 9.75,
+        "citations": [
+            {
+                "page": 23,
+                "chunk_id": 88
+            },
+            {
+                "page": 23,
+                "chunk_id": 87
+            },
+            {
+                "page": 13,
+                "chunk_id": 41
+            },
+            {
+                "page": 64,
+                "chunk_id": 191
+            },
+            {
+                "page": 24,
+                "chunk_id": 90
+            }
+        ],
+        "error": null
+    },
+    {
+        "id": 23,
+        "type": "scan",
+        "question": "According to the Assemblage (%) chart on page 24, which category contributed the largest share of marine fish landings, and what was its percentage?",
+        "expected_answer": "Pelagic finfish, 55%.",
+        "actual_answer": "According to the Assemblage (%) chart on page 24, the category that contributed the largest share of marine fish landings is pelagic, with a percentage of 55% [Page 24].",
+        "passed": false,
+        "latency_seconds": 5.28,
+        "citations": [
+            {
+                "page": 24,
+                "chunk_id": 91
+            },
+            {
+                "page": 84,
+                "chunk_id": 241
+            },
+            {
+                "page": 88,
+                "chunk_id": 253
+            },
+            {
+                "page": 55,
+                "chunk_id": 165
+            },
+            {
+                "page": 53,
+                "chunk_id": 160
+            }
+        ],
+        "error": null
+    },
+    {
+        "id": 24,
+        "type": "scan",
+        "question": "According to the major landings chart on page 46, what were the non-penaeid shrimp landings in Gujarat in 2023?",
+        "expected_answer": "169.61 thousand tonnes",
+        "actual_answer": "According to the major landings chart on page 46, the non-penaeid shrimp landings in Gujarat in 2023 were 169.61 thousand tonnes [Page 46].",
+        "passed": true,
+        "latency_seconds": 6.0,
+        "citations": [
+            {
+                "page": 46,
+                "chunk_id": 142
+            },
+            {
+                "page": 46,
+                "chunk_id": 143
+            },
+            {
+                "page": 48,
+                "chunk_id": 148
+            },
+            {
+                "page": 49,
+                "chunk_id": 150
+            },
+            {
+                "page": 47,
+                "chunk_id": 145
+            }
+        ],
+        "error": null
+    },
+    {
+        "id": 25,
+        "type": "scan",
+        "question": "According to the valuation data on page 158, what was the marketing efficiency of marine fisheries in 2023?",
+        "expected_answer": "72.42%",
+        "actual_answer": "",
+        "passed": false,
+        "latency_seconds": 0.31,
+        "citations": [],
+        "error": "HTTP 500: {'detail': '[Errno 11001] getaddrinfo failed'}"
+    },
+    {
+        "id": 25,
+        "type": "unanswerable",
+        "question": "Who is the current President of France?",
+        "expected_answer": "I don't know. The document does not contain information about the President of France.",
+        "actual_answer": "",
+        "passed": false,
+        "latency_seconds": 14.08,
+        "citations": [],
+        "error": "HTTP 500: {'detail': '[WinError 10054] An existing connection was forcibly closed by the remote host'}"
+    },
+    {
+        "id": 26,
+        "type": "unanswerable",
+        "question": "What was India's population in 2023?",
+        "expected_answer": "I don't know. The document does not provide India's population in 2023.",
+        "actual_answer": "",
+        "passed": false,
+        "latency_seconds": 0.07,
+        "citations": [],
+        "error": "HTTP 500: {'detail': '[Errno 11001] getaddrinfo failed'}"
+    },
+    {
+        "id": 27,
+        "type": "unanswerable",
+        "question": "What was the GDP growth rate of India in 2023?",
+        "expected_answer": "I don't know. The document does not provide India's GDP growth rate.",
+        "actual_answer": "I don't know. The document does not contain enough relevant information.",
+        "passed": true,
+        "latency_seconds": 2.87,
+        "citations": [],
+        "error": null
+    },
+    {
+        "id": 28,
+        "type": "unanswerable",
+        "question": "What was the average rainfall in Chennai during 2023?",
+        "expected_answer": "I don't know. The document does not contain Chennai's rainfall data.",
+        "actual_answer": "I don't know. The document does not contain enough relevant information.",
+        "passed": true,
+        "latency_seconds": 2.94,
+        "citations": [],
+        "error": null
+    },
+    {
+        "id": 29,
+        "type": "unanswerable",
+        "question": "Which country exported the most automobiles in 2023?",
+        "expected_answer": "I don't know. The document does not provide automobile export rankings.",
+        "actual_answer": "I don't know. The document does not contain enough relevant information.",
+        "passed": true,
+        "latency_seconds": 3.86,
+        "citations": [],
+        "error": null
+    },
+    {
+        "id": 30,
+        "type": "unanswerable",
+        "question": "What is the current price of crude oil per barrel?",
+        "expected_answer": "I don't know. The document does not provide current crude oil prices.",
+        "actual_answer": "I don't know. The document does not contain enough relevant information.",
+        "passed": true,
+        "latency_seconds": 2.58,
+        "citations": [],
+        "error": null
+    }
+]
